@@ -1,7 +1,7 @@
 {
   "metrics": [
     {
-      "value": "42,121",
+      "value": "42,245",
       "label": "Google Scholar citations"
     },
     {
@@ -113,6 +113,6 @@
       "caption": ""
     }
   ],
-  "metrics_updated": "30 November 2026",
+  "metrics_updated": "7 December 2026",
   "badge": "images/gsite/impact-ea8e3dd1b1d7.png"
 }
